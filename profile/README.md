@@ -22,7 +22,7 @@ We are a mix of professionals:
 ### 📫 Contact Us
 *   🌐 Website: [mozkilo.com](https://mozkilo.com)
 *   💼 LinkedIn: [linkedin.com/company/mozkilo](https://linkedin.com/company/mozkilo)
-(* *   🐦 X (Twitter): [@mozkiloHQ](https://x.com/mozkiloHQ) *)
+<!--* 🐦 X (Twitter): [@mozkiloHQ](https://x.com/mozkiloHQ) -->
 
 ---
 *Building tech that understands the numbers and looks good doing it.*
